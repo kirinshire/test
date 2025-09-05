@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cuestionario: Protección de Datos y Ciberseguridad</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      padding: 20px;
+    }
+    .pregunta {
+      background-color: #fff;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-left: 5px solid #007BFF;
+    }
+    .opciones label {
+      display: block;
+      margin: 5px 0;
+    }
+    .retroalimentacion {
+      color: red;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    .correcto {
+      color: green;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🛡️ Cuestionario: Guardianes de la Privacidad</h1>
+  <form id="cuestionario">
+
+    <!-- Pregunta 1 -->
+    <div class="pregunta">
+      <p><strong>1. Una app recopila la ubicación GPS de los usuarios sin pedir permiso. ¿Qué tipo de responsabilidad podría enfrentar?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q1" value="a"> a) Penal</label>
+        <label><input type="radio" name="q1" value="b"> b) Civil</label>
+        <label><input type="radio" name="q1" value="c"> c) Administrativa</label>
+      </div>
+      <div class="retroalimentacion" id="r1"></div>
+    </div>
+
+    <!-- Pregunta 2 -->
+    <div class="pregunta">
+      <p><strong>2. ¿Qué principio de "Privacidad desde el Diseño" se viola si una app tiene configuraciones de privacidad complejas y ocultas?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q2" value="a"> a) Privacidad por defecto</label>
+        <label><input type="radio" name="q2" value="b"> b) Transparencia</label>
+        <label><input type="radio" name="q2" value="c"> c) Funcionalidad completa</label>
+      </div>
+      <div class="retroalimentacion" id="r2"></div>
+    </div>
+
+    <!-- Pregunta 3 -->
+    <div class="pregunta">
+      <p><strong>3. Un empleado filtra datos médicos por venganza. ¿Qué tipo de responsabilidad enfrenta?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q3" value="a"> a) Civil</label>
+        <label><input type="radio" name="q3" value="b"> b) Penal</label>
+        <label><input type="radio" name="q3" value="c"> c) Administrativa</label>
+      </div>
+      <div class="retroalimentacion" id="r3"></div>
+    </div>
+
+    <!-- Pregunta 4 -->
+    <div class="pregunta">
+      <p><strong>4. ¿Cuál es el riesgo principal del "Mapa de Vecinos" en la app MiBarrio?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q4" value="a"> a) Mal uso de datos de salud</label>
+        <label><input type="radio" name="q4" value="b"> b) Exposición de ubicación personal</label>
+        <label><input type="radio" name="q4" value="c"> c) Robo de contraseñas</label>
+      </div>
+      <div class="retroalimentacion" id="r4"></div>
+    </div>
+
+    <!-- Pregunta 5 -->
+    <div class="pregunta">
+      <p><strong>5. ¿Qué tipo de datos considerarías "sensibles" en una app que recoge historial médico y preferencias políticas?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q5" value="a"> a) Solo el nombre</label>
+        <label><input type="radio" name="q5" value="b"> b) Historial médico y preferencias políticas</label>
+        <label><input type="radio" name="q5" value="c"> c) Solo el correo electrónico</label>
+      </div>
+      <div class="retroalimentacion" id="r5"></div>
+    </div>
+
+    <!-- Pregunta 6 -->
+    <div class="pregunta">
+      <p><strong>6. ¿Qué analogía representa mejor la "Privacidad desde el Diseño"?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q6" value="a"> a) Ponerle cerradura a la casa después de un robo</label>
+        <label><input type="radio" name="q6" value="b"> b) Construir la casa con seguridad desde el inicio</label>
+        <label><input type="radio" name="q6" value="c"> c) Dejar la puerta abierta y poner una cámara</label>
+      </div>
+      <div class="retroalimentacion" id="r6"></div>
+    </div>
+
+    <!-- Pregunta 7 -->
+    <div class="pregunta">
+      <p><strong>7. ¿Qué debe hacer una empresa si un hacker roba datos por una vulnerabilidad no parcheada?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q7" value="a"> a) Negar el incidente</label>
+        <label><input type="radio" name="q7" value="b"> b) Informar a los afectados y autoridades</label>
+        <label><input type="radio" name="q7" value="c"> c) Pagar al hacker</label>
+      </div>
+      <div class="retroalimentacion" id="r7"></div>
+    </div>
+
+    <!-- Pregunta 8 -->
+    <div class="pregunta">
+      <p><strong>8. ¿Qué principio se aplica cuando los mensajes están cifrados de extremo a extremo?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q8" value="a"> a) Privacidad por defecto</label>
+        <label><input type="radio" name="q8" value="b"> b) Aseguramiento de la privacidad</label>
+        <label><input type="radio" name="q8" value="c"> c) Transparencia</label>
+      </div>
+      <div class="retroalimentacion" id="r8"></div>
+    </div>
+
+    <!-- Pregunta 9 -->
+    <div class="pregunta">
+      <p><strong>9. ¿Qué tipo de responsabilidad puede enfrentar una empresa que no destruye datos tras su uso?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q9" value="a"> a) Penal</label>
+        <label><input type="radio" name="q9" value="b"> b) Civil</label>
+        <label><input type="radio" name="q9" value="c"> c) Administrativa</label>
+      </div>
+      <div class="retroalimentacion" id="r9"></div>
+    </div>
+
+    <!-- Pregunta 10 -->
+    <div class="pregunta">
+      <p><strong>10. ¿Cuál es el objetivo principal de una Evaluación de Impacto de Privacidad (PIA)?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q10" value="a"> a) Vender más productos</label>
+        <label><input type="radio" name="q10" value="b"> b) Prevenir riesgos antes de usar datos personales</label>
+        <label><input type="radio" name="q10" value="c"> c) Aumentar la velocidad del sistema</label>
+      </div>
+      <div class="retroalimentacion" id="r10"></div>
+    </div>
+
+    <!-- Pregunta 11 -->
+    <div class="pregunta">
+      <p><strong>11. ¿Qué tipo de responsabilidad implica una multa por parte de PRODHAB?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q11" value="a"> a) Penal</label>
+        <label><input type="radio" name="q11" value="b"> b) Civil</label>
+        <label><input type="radio" name="q11" value="c"> c) Administrativa</label>
+      </div>
+      <div class="retroalimentacion" id="r11"></div>
+    </div>
+
+    <!-- Pregunta 12 -->
+    <div class="pregunta">
+      <p><strong>12. ¿Qué analogía describe mejor el robo de datos por una vulnerabilidad no parcheada?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q12" value="a"> a) Dejar la puerta de casa abierta</label>
+        <label><input type="radio" name="q12" value="b"> b) Tener una alarma sin batería</label>
+        <label><input type="radio" name="q12" value="c"> c) Perder las llaves en la calle</label>
+      </div>
+      <div class="retroalimentacion" id="r12"></div>
+    </div>
+
+    <!-- Pregunta 13 -->
+    <div class="pregunta">
+      <p><strong>13. ¿Qué debe incluir una política de privacidad para cumplir con el principio de transparencia?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q13" value="a"> a) Lenguaje claro y accesible</label>
+        <label><input type="radio" name="q13" value="b"> b) Solo términos legales</label>
+        <label><input type="radio" name="q13" value="c"> c) Publicidad de la empresa</label>
+      </div>
+      <div class="retroalimentacion" id="r13"></div>
+    </div>
+
+    <!-- Pregunta 14 -->
+    <div class="pregunta">
+      <p><strong>14. ¿Qué tipo de responsabilidad puede enfrentar un hacker que vende datos robados?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q14" value="a"> a) Civil</label>
+        <label><input type="radio" name="q14" value="b"> b) Penal</label>
+        <label><input type="radio" name="q14" value="c"> c) Administrativa</label>
+      </div>
+      <div class="retroalimentacion" id="r14"></div>
+    </div>
+
+    <!-- Pregunta 15 -->
+    <div class="pregunta">
+      <p><strong>15. ¿Qué principio de privacidad se viola si una app activa funciones de geolocalización por defecto?</strong></p>
+      <div class="opciones">
+        <label><input type="radio" name="q15" value="a"> a) Privacidad por defecto</label>
+        <label><input type="radio" name="q15" value="b"> b) Transparencia</label>
+        <label><input type="radio" name="q15" value="c"> c) Funcionalidad completa</label>
+      </div>
+      <div class="retroalimentacion" id="r15"></div>
+    </div>
+
+    <button type="button" onclick="evaluarCuestionario()">Enviar respuestas</button>
+  </form>
+
+  <script>
+    const respuestasCorrectas = {
+      q1: "c",
+      q2: "b",
+      q3: "b",
+      q4: "b",
+      q5: "b",
+      q6: "b",
+      q7: "b",
+      q8: "b",
+      q9: "c",
+      q10: "b",
+      q11: "c",
+      q12: "a",
+      q13: "a",
+      q14: "b",
+      q15: "a"
+    };
+
+    const retroalimentacion = {
+      q1: "Incorrecto. La PRODHAB puede multar por incumplir leyes, lo cual es una sanción administrativa.",
+      q2: "Incorrecto. Si el usuario no entiende cómo proteger su privacidad, falta transparencia.",
+      q3: "Incorrecto. Filtrar datos por venganza es un delito, por lo tanto, es responsabilidad penal.",
+      q4: "Incorrecto. El riesgo principal es exponer la ubicación de los usuarios sin consentimiento.",
+      q5: "Incorrecto. Esos datos son sensibles y requieren mayor protección.",
+      q6: "Incorrecto. La privacidad desde el diseño implica construir con seguridad desde el inicio.",
+      q7: "Incorrecto. Siempre se debe informar a los afectados y a las autoridades.",
+      q8: "Incorrecto. El cifrado de extremo a extremo asegura la privacidad durante la transmisión.",
+      q9: "Incorrecto. No destruir datos puede ser una violación regulatoria, es decir, administrativa.",
+      q10: "Incorrecto. La PIA busca prevenir riesgos antes de usar datos personales.",
+      q11: "Incorrecto. PRODHAB impone sanciones administrativas.",
+      q12: "Incorrecto. Una vulnerabilidad no parcheada es como dejar la puerta abierta.",
+      q13: "Incorrecto. La transparencia requiere claridad, no solo términos legales.",
+      q14: "Incorrecto. Vender datos robados es un delito penal.",
+      q15: "Incorrecto. Activar funciones sin consentimiento viola la privacidad por defecto."
+    };
+
+    function evaluarCuestionario() {
+      let form = document.getElementById("cuestionario");
+      let formData = new FormData(form);
+      for (let [key, value] of formData.entries()) {
+        let retro = document.getElementById("r" + key.slice(1));
+        if (value === respuestasCorrectas[key]) {
+          retro.innerHTML = "<span class='correcto'>✅ Correcto</span>";
+        } else {
+          retro.innerHTML = retroalimentacion[key];
+        }
+      }
+    }
+  </script>
+
+</body>
+</html>
